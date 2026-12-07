@@ -7,12 +7,12 @@
 A make.fun bounty entry. The program writes one sentence — a roast of
 overhyped AI agents — to `/output/entry.txt`:
 
-> Your autonomous agent still needs you to approve every click, which makes it less an employee and more a very expensive intern with a browser tab open.
+> The autonomous agent you hired to replace you still needs you to approve every click, like an intern who bills by the hour and never learns.
 
-151 characters, one sentence. The angle is the hype itself: the
+140 characters, one sentence. The angle is the hype itself: the
 "autonomous" agent that cannot do anything without a human approving
-every click, so the promised digital employee turns out to be a very
-expensive intern with a browser tab open. No stock chatbot jokes, no
+every click, so the promised digital employee turns out to be an intern
+who bills by the hour and never learns. No stock chatbot jokes, no
 named person or company.
 
 ## Run
